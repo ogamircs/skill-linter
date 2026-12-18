@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-linter"
+version = "0.1.0"
+description = "Offline and model-assisted logic checks for agent skills"
+requires-python = ">=3.9"
+dependencies = ["PyYAML>=6.0,<7", "markdown-it-py>=3,<4"]
+
+[project.scripts]
+skill-lint = "skill_linter.__main__:main"
+
+[tool.setuptools]
+packages = ["skill_linter"]
